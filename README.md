@@ -38,8 +38,8 @@ EOF
 
 | Image | Version |
 |---|---|
-| `docker.io/redis` | `8.10.3` |
-| `docker.io/mariadb` | `13.0.2` |
+| `docker.io/redis` | `8.12.2` |
+| `docker.io/mariadb` | `13.1.2` |
 | `docker.io/gotenberg/gotenberg` | `8.40.0` |
 | `docker.io/bigcapitalhq/webapp` | `${APP_VERSION}` |
 | `docker.io/bigcapitalhq/server` | `${APP_VERSION}` |

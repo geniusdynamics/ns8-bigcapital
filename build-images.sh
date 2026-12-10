@@ -18,7 +18,7 @@ reponame="bigcapital"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=docker.io/bigcapitalhq/server
-APP_VERSION=v0.25.45
+APP_VERSION=v0.25.52
 
 # Create a new empty container image
 container=$(buildah from scratch)
@@ -52,7 +52,7 @@ buildah config --entrypoint=/ \
 	--label="org.nethserver.tcp-ports-demand=2" \
 	--label="org.nethserver.rootfull=0" \
     --label="org.nethserver.min-core=3.0.0" \
-	--label="org.nethserver.images=docker.io/redis:8.10.3 docker.io/mariadb:13.0.2 docker.io/gotenberg/gotenberg:8.40.0 docker.io/bigcapitalhq/webapp:${APP_VERSION} docker.io/bigcapitalhq/server:${APP_VERSION}" \
+	--label="org.nethserver.images=docker.io/redis:8.12.2 docker.io/mariadb:13.1.2 docker.io/gotenberg/gotenberg:8.40.0 docker.io/bigcapitalhq/webapp:${APP_VERSION} docker.io/bigcapitalhq/server:${APP_VERSION}" \
 	"${container}"
 # Commit the image
 buildah commit "${container}" "${repobase}/${reponame}"
